@@ -1,4 +1,13 @@
 # Research projects
+- title: "FloorSDF: Reconstructing Floorplans from 3D Scans"
+  image: "images/research/floorsdf-cloud.webp"
+  image_alt: "Cutaway view of a scanned apartment in Structured3D scene 3301"
+  result_image: "images/research/floorsdf-plan.webp"
+  result_alt: "FloorSDF reconstruction of the same apartment with a different color for each room"
+  description: "FloorSDF turns a 3D scan into an editable floorplan. It predicts the distance to room boundaries from a top-down density map, traces each room as a polygon, and refines the corners. Explore the scans and reconstructed rooms in our interactive demo."
+  website_link: "https://iset-lab.github.io/FloorSDF/"
+  supplement_link: "https://iset-lab.github.io/FloorSDF/assets/FloorSDF-Supplement.pdf"
+
 - title: "XR-Based Digital Twin Training for Indoor Drone Operations"
   image: "images/research/indoor_drone_xr.jpg"
   description: "Leveraging drone photogrammetry and laser scanning to create high-fidelity digital twins for immersive XR environments, enabling first responders to practice indoor drone navigation and hazard recognition in simulated emergency scenarios."

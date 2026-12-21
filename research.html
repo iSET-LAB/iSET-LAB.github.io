@@ -18,16 +18,32 @@ description: Ongoing research projects at iSET Lab - Digital Twins, AI, XR, and 
         <div class="card-grid">
             {% for project in site.data.research %}
             <div class="card">
+                {% if project.result_image %}
+                <div class="card-image" style="display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 0.35rem; height: auto; padding: 1rem 0.4rem; background: var(--bg-light);">
+                    <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt }}" style="width: 100%; min-width: 0;">
+                    <span aria-hidden="true" style="color: var(--primary); font-size: 1.3rem;">&rarr;</span>
+                    <img src="{{ project.result_image | relative_url }}" alt="{{ project.result_alt }}" style="width: 100%; min-width: 0;">
+                </div>
+                {% else %}
                 <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" class="card-image">
+                {% endif %}
                 <h3 class="card-title">{{ project.title }}</h3>
                 <p class="card-text">{{ project.description }}</p>
-                <div class="flex gap-1 mt-1">
+                <div class="flex flex-wrap gap-1 mt-1">
+                    {% if project.pdf_link %}
                     <a href="{{ project.pdf_link }}" class="btn btn-outline"
                         style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">[pdf]</a>
+                    {% endif %}
                     <a href="{{ project.website_link }}" class="btn btn-outline"
                         style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">[website]</a>
+                    {% if project.supplement_link %}
+                    <a href="{{ project.supplement_link }}" class="btn btn-outline"
+                        style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">[supplement PDF]</a>
+                    {% endif %}
+                    {% if project.code_link %}
                     <a href="{{ project.code_link }}" class="btn btn-outline"
                         style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">[code]</a>
+                    {% endif %}
                 </div>
             </div>
             {% endfor %}
