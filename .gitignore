@@ -4,6 +4,9 @@ _site/
 # Ignore the directory for local files during development
 local/
 
+# Keep the original Trimble project local. The tour uses images/virtual-lab/.
+/for website_TDX/
+
 # Ignore the Gemfile that is generated
 Gemfile.lock
 

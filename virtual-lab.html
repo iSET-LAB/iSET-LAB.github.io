@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Explore the iSET Lab at The University of Texas at Arlington through a 3D laser scan and three panoramic views.">
+  <title>Virtual Lab | iSET Lab at UTA</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/virtual-lab.css">
+  <script defer src="js/virtual-lab.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./" class="identity" aria-label="Back to the iSET Lab homepage">
+      <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+      <img src="images/logo.png" alt="" width="42" height="42">
+      <div>iSET Lab<small>UT Arlington</small></div>
+    </a>
+    <h1>Virtual Lab</h1>
+    <div class="actions">
+      <button id="help" title="Tour controls" aria-label="Tour controls">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 2.8q-1 .4-1 2m0 3h.01"/></svg>
+      </button>
+      <button id="fullscreen" title="Enter fullscreen" aria-label="Enter fullscreen">
+        <svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <svg id="base" aria-hidden="true" hidden><polygon/><polygon/></svg>
+    <canvas tabindex="0" aria-label="Interactive lab. Drag or use the arrow keys to look around. Use plus or minus to zoom."></canvas>
+    <div id="markers"></div>
+    <nav aria-label="Tour view">
+      <button id="tour" aria-pressed="true">
+        <svg viewBox="0 0 24 24"><path d="M7 16c-3-1-5-2-5-4 0-3 5-5 10-5s10 2 10 5c0 2-3 4-9 5m3-3-3 3 3 3"/></svg>
+        Walkthrough
+      </button>
+      <button id="model" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>
+        Dollhouse
+      </button>
+    </nav>
+    <div class="tools" role="group" aria-label="View controls">
+      <button id="plus" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+      <button id="minus" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+      <button id="reset" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+    </div>
+    <div id="status" role="status">Loading the lab…</div>
+    <div id="locations" role="group" aria-label="Panorama locations">
+      <button data-id="0"><img src="images/virtual-lab/thumb-1.jpg" alt=""><span>Robotics</span></button>
+      <button data-id="1"><img src="images/virtual-lab/thumb-2.jpg" alt=""><span>Workbench</span></button>
+      <button data-id="2"><img src="images/virtual-lab/thumb-3.jpg" alt=""><span>Workstations</span></button>
+    </div>
+    <p id="tip">Drag to look around</p>
+    <aside id="info" hidden>
+      <button id="close" aria-label="Close equipment details">×</button>
+      <h2></h2>
+      <p></p>
+    </aside>
+  </main>
+  <dialog>
+    <form method="dialog"><button aria-label="Close tour controls">×</button></form>
+    <h2>Explore iSET Lab</h2>
+    <p>Drag or use the arrow keys to look around. Scroll, pinch, or press + and − to zoom. Press R to reset the view.</p>
+    <p>Select a floor marker or a thumbnail to move to another scan. Select an information icon to learn about equipment.</p>
+    <p>Choose <strong>Dollhouse</strong> to rotate the Trimble X9 laser scan. Select a numbered marker to step inside.</p>
+  </dialog>
+  <noscript>This interactive tour requires JavaScript.</noscript>
+</body>
+</html>
