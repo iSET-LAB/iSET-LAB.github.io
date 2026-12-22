@@ -7,6 +7,7 @@
   description: "FloorSDF turns a 3D scan into an editable floorplan. It predicts the distance to room boundaries from a top-down density map, traces each room as a polygon, and refines the corners. Explore the scans and reconstructed rooms in our interactive demo."
   website_link: "https://iset-lab.github.io/FloorSDF/"
   pdf_link: "https://arxiv.org/pdf/2612.32703"
+  supplement_link: "https://iset-lab.github.io/FloorSDF/assets/FloorSDF-Supplement.pdf"
 
 - title: "XR-Based Digital Twin Training for Indoor Drone Operations"
   image: "images/research/indoor_drone_xr.jpg"
