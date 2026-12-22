@@ -8,6 +8,8 @@
   website_link: "https://iset-lab.github.io/FloorSDF/"
   pdf_link: "https://arxiv.org/pdf/2612.32703"
   supplement_link: "https://iset-lab.github.io/FloorSDF/assets/FloorSDF-Supplement.pdf"
+  code_link: "https://github.com/iSET-LAB/FloorSDF-Code"
+  code_label: "code · private"
 
 - title: "XR-Based Digital Twin Training for Indoor Drone Operations"
   image: "images/research/indoor_drone_xr.jpg"

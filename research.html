@@ -42,7 +42,7 @@ description: Ongoing research projects at iSET Lab - Digital Twins, AI, XR, and 
                     {% endif %}
                     {% if project.code_link %}
                     <a href="{{ project.code_link }}" class="btn btn-outline"
-                        style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">[code]</a>
+                        style="font-size: 0.85rem; padding: 0.4rem 0.8rem;">[{{ project.code_label | default: 'code' }}]</a>
                     {% endif %}
                 </div>
             </div>
